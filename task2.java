@@ -47,12 +47,8 @@ public class task2 {
         }
 
         System.out.println();
-
-        int secondLowest = numbers[1];
-        int secondHighest = numbers[numbers.length - 2];
-
-        System.out.println("Second lowest: " + secondLowest);
-        System.out.println("Second highest: " + secondHighest);
+findSecondNumbers(numbers);
+       
     }
     public static void sortArray(int[] numbers) {
     for (int i = 0; i < numbers.length - 1; i++) {
@@ -64,5 +60,9 @@ public class task2 {
             }
         }
     }
+}
+    public static void findSecondNumbers(int[] numbers) {
+    System.out.println("Second lowest: " + numbers[1]);
+    System.out.println("Second highest: " + numbers[numbers.length - 2]);
 }
 }
